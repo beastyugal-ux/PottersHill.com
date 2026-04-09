@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Camp Potter's Hill in Shimla with 17 unique units: 2 Mud Houses, 6 Luxury Tents, and 9 Cottages.">
+  <meta name="theme-color" content="#1f3528">
+  <title>Camp Potter's Hill | Shimla Stay</title>
+  <link rel="icon" type="image/png" href="assets/logo/camp-potters-hill-logo.png">
+  <style>
+    :root{--forest:#1f3528;--sand:#f4eedf;--clay:#b16b36;--text:#1f241e;--muted:#5f665e;--line:rgba(31,53,40,.12);--card:#fffdf8;--max:1160px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font:16px/1.6 "Trebuchet MS","Gill Sans",sans-serif;color:var(--text);background:linear-gradient(180deg,#f0eadc,#fffdf8)}
+    h1,h2,h3{margin:0;font-family:"Book Antiqua",Georgia,serif;line-height:1.08} p{margin:0} a{text-decoration:none;color:inherit} img{display:block;max-width:100%} code{font-family:Consolas,monospace}
+    .wrap{width:min(calc(100% - 2rem),var(--max));margin:auto}.tag{display:inline-block;padding:.35rem .7rem;border-radius:999px;background:#efe4cf;color:var(--clay);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.95rem 1.25rem;border-radius:999px;border:1px solid transparent;font-weight:700;cursor:pointer}.btn.primary{background:linear-gradient(135deg,var(--forest),#49624d);color:#fff}.btn.ghost{background:#fff;border-color:var(--line);color:var(--forest)}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,253,248,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:74px}
+    .brand{display:flex;align-items:center;gap:.9rem}.brand img{width:52px;height:52px;padding:.3rem;border-radius:16px;background:#fff;box-shadow:0 12px 28px rgba(31,53,40,.1)}.brand b{display:block}.brand span{display:block;color:var(--muted);font-size:.82rem}
+    .nav{display:flex;gap:1.2rem;font-weight:700;color:var(--muted)}.nav a:hover{color:var(--forest)}.menu{display:none;width:46px;height:46px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--forest);font-size:1.2rem}.mobile{display:none;padding:0 0 1rem}.mobile.open{display:grid;gap:.55rem}.mobile a{padding:.85rem 1rem;border:1px solid var(--line);border-radius:14px;background:#fff;font-weight:700}
+    .hero{min-height:90vh;display:flex;align-items:center;color:#fff;background:linear-gradient(135deg,rgba(14,24,18,.88),rgba(31,53,40,.58)),url("assets/gallery/greenery-1.jpg") center/cover no-repeat}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.5rem;padding:4.5rem 0 5rem}
+    .hero h1{font-size:clamp(3rem,7vw,5.8rem);max-width:11ch}.hero p{margin-top:1rem;max-width:42rem;color:rgba(255,255,255,.86);font-size:clamp(1rem,2vw,1.15rem)}.hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.8rem}.stats{display:grid;gap:1rem;align-content:end}
+    .stat{padding:1.1rem 1.2rem;border:1px solid rgba(255,255,255,.18);border-radius:24px;background:rgba(255,255,255,.12);backdrop-filter:blur(10px)}.stat strong{display:block;font:2rem "Book Antiqua",Georgia,serif}.stat span{color:rgba(255,255,255,.75)}
+    section{padding:4.8rem 0}.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1.8rem}.head h2{font-size:clamp(2rem,4vw,3.3rem);max-width:12ch}.head p{max-width:34rem;color:var(--muted)}
+    .panel,.card,.review,.contact-panel{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:0 22px 50px rgba(31,53,40,.12)}.intro{display:grid;grid-template-columns:1.15fr .85fr;gap:1.3rem}.panel{padding:1.8rem}
+    .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:1.2rem}.metric{padding:1rem;border:1px solid var(--line);border-radius:18px;background:#fff}.metric strong{display:block;color:var(--forest);font:1.6rem "Book Antiqua",Georgia,serif}
+    .list{display:grid;gap:.7rem;margin-top:1.1rem;color:var(--muted)} .list div{display:flex;gap:.7rem} .dot{width:.7rem;height:.7rem;flex:0 0 .7rem;margin-top:.45rem;border-radius:999px;background:linear-gradient(135deg,#d8ac63,var(--clay))}
+    .stays,.gallery,.activities,.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}.card{overflow:hidden}.media{position:relative;aspect-ratio:4/4.7;overflow:hidden}.media img{width:100%;height:100%;object-fit:cover}.badge{position:absolute;top:1rem;left:1rem;padding:.4rem .7rem;border-radius:999px;background:rgba(14,24,18,.8);color:#fff;font-size:.75rem;font-weight:700}
+    .body{padding:1.35rem;display:grid;gap:.9rem}.body h3{font-size:1.9rem}.price{display:flex;align-items:end;justify-content:space-between;gap:.8rem;padding-bottom:.9rem;border-bottom:1px solid var(--line)} .price strong{color:var(--forest);font:1.45rem "Book Antiqua",Georgia,serif} .price span{color:var(--muted);font-size:.88rem}
+    .chips{display:flex;flex-wrap:wrap;gap:.55rem}.chip{padding:.42rem .75rem;border-radius:999px;background:var(--sand);color:var(--forest);font-size:.84rem;font-weight:700}
+    .video-box,.form-card{border:1px solid var(--line);border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 22px 50px rgba(31,53,40,.12)} .tabs{display:flex;flex-wrap:wrap;gap:.75rem;padding:1.1rem;border-bottom:1px solid var(--line)}
+    .tab,.filter{padding:.8rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);font-weight:700;cursor:pointer}.tab.active,.filter.active{background:var(--forest);border-color:var(--forest);color:#fff}
+    .video{display:none;grid-template-columns:.92fr 1.08fr;gap:1.1rem;padding:1.2rem}.video.active{display:grid}.video-copy{display:grid;gap:.9rem;align-content:center}.video-copy h3,.story .body h3{font-size:2rem}.video-copy p{color:var(--muted)} .frame{aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000}.frame iframe{width:100%;height:100%;border:0}
+    .filters{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.1rem}.gallery .card{cursor:pointer}.gallery .media{aspect-ratio:4/4.2}.gallery .body{display:flex;align-items:center;justify-content:space-between;background:#fff;font-weight:700}.two,.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:1.2rem}
+    .note{padding:1rem;border:1px solid var(--line);border-radius:18px;background:#fff;color:var(--muted)}.reviews .review{padding:1.5rem;display:grid;gap:.85rem;background:linear-gradient(180deg,#fff,#f9f4ea)}.stars{color:#d3a450;letter-spacing:.18em;font-size:.92rem}.review b{color:var(--forest)}
+    .contact{color:#fff;background:linear-gradient(135deg,rgba(14,24,18,.95),rgba(31,53,40,.84)),url("assets/gallery/exterior-2.jpg") center/cover no-repeat}.contact-panel{padding:1.5rem;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.16);box-shadow:none;backdrop-filter:blur(10px)} .contact-panel p,.contact-panel a{color:rgba(255,255,255,.84)}
+    .contact-list{display:grid;gap:.8rem;margin-top:1rem}.contact-item{padding:1rem;border-radius:18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12)} .form-card h3{padding:1.35rem 1.35rem 0}.form{display:grid;gap:.9rem;padding:1.35rem}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+    .field{display:grid;gap:.35rem}.field label{font-size:.9rem;font-weight:700;color:var(--forest)} .field input,.field select,.field textarea{width:100%;padding:.88rem .95rem;border-radius:16px;border:1px solid var(--line);background:#fcfbf8} .field textarea{min-height:120px;resize:vertical}
+    footer{padding:1.8rem 0;background:#f2ecdf;border-top:1px solid var(--line);color:var(--muted)} .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem} .foot-links{display:flex;flex-wrap:wrap;gap:1rem}
+    .float{position:fixed;right:1.15rem;bottom:1.15rem;z-index:18;width:60px;height:60px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#2fb25f,#148748);color:#fff;font-weight:800;font-size:1.45rem;box-shadow:0 18px 34px rgba(20,135,72,.36)}
+    .modal,.lightbox{position:fixed;inset:0;z-index:30;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(15,23,18,.82);backdrop-filter:blur(8px)} .modal.open,.lightbox.open{display:flex} .sheet{width:min(100%,860px);background:#fff;border-radius:26px;box-shadow:0 28px 80px rgba(0,0,0,.28)} .sheet-head{display:flex;justify-content:space-between;gap:1rem;padding:1.4rem 1.4rem 0} .sheet-body{display:grid;gap:1rem;padding:1.1rem 1.4rem 1.4rem} .close{width:42px;height:42px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--forest);font-size:1.3rem;cursor:pointer}
+    .lightbox img{width:min(100%,1050px);max-height:84vh;object-fit:contain;border-radius:24px;background:#0b130e}
+    @media (max-width:1024px){.hero-grid,.intro,.two,.contact-grid,.video{grid-template-columns:1fr}.stays,.gallery,.activities,.reviews{grid-template-columns:repeat(2,1fr)}.metrics{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:780px){.nav,.desktop-book{display:none}.menu{display:inline-flex;align-items:center;justify-content:center}.hero{min-height:auto}.hero-grid{padding:3.5rem 0 4.5rem}.hero-actions{flex-direction:column;align-items:stretch}.grid,.stays,.gallery,.activities,.reviews,.metrics{grid-template-columns:1fr}.btn{width:100%}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="topbar">
+        <a class="brand" href="#home">
+          <img src="assets/logo/camp-potters-hill-logo.png" alt="Camp Potter's Hill logo">
+          <div><b>Camp Potter's Hill</b><span>Glamping in Shimla</span></div>
+        </a>
+        <nav class="nav">
+          <a href="#stay">Stay</a><a href="#videos">Video Hub</a><a href="#gallery">Gallery</a><a href="#lifestyle">Lifestyle</a><a href="#adventure">Adventure</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+        </nav>
+        <div style="display:flex;gap:.8rem;align-items:center">
+          <a class="btn ghost desktop-book" href="https://wa.me/918219176573?text=Hi%20Camp%20Potter%27s%20Hill%2C%20I%27d%20like%20to%20book%20a%20stay" target="_blank" rel="noopener noreferrer">Book on WhatsApp</a>
+          <button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button>
+        </div>
+      </div>
+      <nav class="mobile" id="mobileNav">
+        <a href="#stay">Stay</a><a href="#videos">Video Hub</a><a href="#gallery">Gallery</a><a href="#lifestyle">Lifestyle</a><a href="#adventure">Adventure</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="tag" style="background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.2)">Camp Potter's Hill • Summer Hill</span>
+          <h1>17 unique stays in the calm hills of Shimla.</h1>
+          
+          <div class="hero-actions">
+            <a class="btn primary" href="#contact">Plan Your Stay</a>
+            <a class="btn ghost" href="#gallery">See the Gallery</a>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>17</strong><span>Unique Units</span></div>
+          <div class="stat"><strong>2 • 6 • 9</strong><span>Mud Houses, Luxury Tents, and Cottages</span></div>
+          <div class="stat"><strong>Shimla</strong><span>Summer Hill, near the station and Viceregal Lodge</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="identity">
+      <div class="wrap">
+        <div class="head">
+          <div><span class="tag">Welcome</span><h2>A stay mix that is easy to browse and book.</h2></div>
+          
+        </div>
+        <div class="intro">
+          <div class="panel">
+            <h3>Property snapshot</h3>
+            <div class="metrics">
+              <div class="metric"><strong>2</strong><span>Mud Houses</span></div>
+              <div class="metric"><strong>6</strong><span>Luxury Tents</span></div>
+              <div class="metric"><strong>9</strong><span>Cottages</span></div>
+              <div class="metric"><strong>171005</strong><span>Shimla PIN</span></div>
+            </div>
+            <div class="list">
+              <div><span class="dot"></span><span>Summer Hill, Van Vihar, Shimla, Himachal Pradesh.</span></div>
+              <div><span class="dot"></span><span>Updated pricing for Mud Houses, Luxury Tents, and Cottages.</span></div>
+              <div><span class="dot"></span><span>New local gallery, dining image, and activity visuals from your links.</span></div>
+            </div>
+          </div>
+          <div class="panel">
+            <h3>Contact</h3>
+            <div class="list">
+              <div><span class="dot"></span><span><a href="tel:+917876065579">Phone: +91 78760-65579</a></span></div>
+              <div><span class="dot"></span><span><a href="tel:+918219176573">Phone: +91 82191-76573</a></span></div>
+              <div><span class="dot"></span><span><a href="mailto:potterhillc@gmail.com">Email: potterhillc@gmail.com</a></span></div>
+              <div><span class="dot"></span><span><a href="https://wa.me/918219176573?text=Hi%20Camp%20Potter%27s%20Hill%2C%20I%27d%20like%20to%20book%20a%20stay" target="_blank" rel="noopener noreferrer">WhatsApp Business: +91 82191-76573</a></span></div>
+              <div><span class="dot"></span><span><a href="https://www.instagram.com/potters.hill?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instagram: @potters.hill</a></span></div>
+              <div><span class="dot"></span><span><a href="https://www.facebook.com/share/1CGA1gpV1p/" target="_blank" rel="noopener noreferrer">Facebook: Potter's Hill</a></span></div>
+              <div><span class="dot"></span><span><a href="https://maps.google.com/?q=Camp+Potter%27s+Hill+Shimla" target="_blank" rel="noopener noreferrer">Open the location in Google Maps</a></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stay">
+      <div class="wrap">
+        <div class="head">
+          <div><span class="tag">Accommodation</span><h2>17 unique units across three stay types.</h2></div>
+          <p>Choose your sanctuary: 2 Mud Houses • 6 Luxury Tents • 9 Cottages.</p>
+        </div>
+        <div class="stays">
+          <article class="card">
+            <div class="media"><img src="assets/rooms/mud-house.jpg" alt="Mud house"><span class="badge">2 Premium Units</span></div>
+            <div class="body">
+              <h3>Mud Houses</h3><p>Rustic mountain character with a warmer, more rooted stay feel.</p>
+              <div class="price"><div><strong>Rs. 3000</strong><span>per night</span></div><button class="btn ghost" type="button" data-stay="mudhouses">Details</button></div>
+              <div class="chips"><span class="chip">Rustic</span><span class="chip">Private feel</span><span class="chip">Hill stay</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media"><img src="assets/gallery/exterior-1.jpg" alt="Luxury tent area"><span class="badge">6 Premium Units</span></div>
+            <div class="body">
+              <h3>Luxury Tents</h3><p>Flexible glamping-style stays at a lighter entry price.</p>
+              <div class="price"><div><strong>Rs. 1500 - 2000</strong><span>per night</span></div><button class="btn ghost" type="button" data-stay="tents">Details</button></div>
+              <div class="chips"><span class="chip">Glamping</span><span class="chip">Scenic</span><span class="chip">Budget friendly</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media"><img src="assets/rooms/cottage.jpg" alt="Cottage"><span class="badge">9 Premium Units</span></div>
+            <div class="body">
+              <h3>Cottages</h3><p>Comfortable hillside cottages for families and small groups.</p>
+              <div class="price"><div><strong>Rs. 1500 - 2000</strong><span>per night</span></div><button class="btn ghost" type="button" data-stay="cottages">Details</button></div>
+              <div class="chips"><span class="chip">Cozy</span><span class="chip">Family fit</span><span class="chip">Easy stay</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="videos">
+      <div class="wrap">
+        <div class="head">
+          <div><span class="tag">Video Hub</span><h2>Updated with your three YouTube links.</h2></div>
+          <p>Switch between cottage walkthroughs, relaxation mode, and a brighter adventure cut.</p>
+        </div>
+        <div class="video-box">
+          <div class="tabs">
+            <button class="tab active" data-video="walkthroughs">Cottage Walkthroughs</button>
+            <button class="tab" data-video="relaxation">Pacific Relaxation</button>
+            <button class="tab" data-video="adventure">Bright &amp; Energetic</button>
+          </div>
+          <div class="video active" data-panel="walkthroughs">
+            <div class="video-copy"><span class="tag">Walkthrough</span><h3>Cottage Walkthroughs</h3><p>Your new walkthrough video is embedded here.</p><a class="btn ghost" href="https://youtu.be/h3I6lG9zEzw?si=DO7tpZAM7OtLtaVa" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
+            <div class="frame"><iframe src="https://www.youtube.com/embed/h3I6lG9zEzw?rel=0" title="Cottage Walkthroughs" loading="lazy" allowfullscreen></iframe></div>
+          </div>
+          <div class="video" data-panel="relaxation">
+            <div class="video-copy"><span class="tag">Relaxation</span><h3>Pacific Relaxation</h3><p>A calmer mood-led preview using your provided link.</p><a class="btn ghost" href="https://youtu.be/RaFQPxWaN88?si=pL-A9GIpop5Z4tCb" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
+            <div class="frame"><iframe src="https://www.youtube.com/embed/RaFQPxWaN88?rel=0" title="Pacific Relaxation" loading="lazy" allowfullscreen></iframe></div>
+          </div>
+          <div class="video" data-panel="adventure">
+            <div class="video-copy"><span class="tag">Energetic</span><h3>Bright &amp; Energetic</h3><p>A more upbeat preview from the updated adventure video link.</p><a class="btn ghost" href="https://youtu.be/uNZb6WYvzxc?si=-YpyiDF6RtPLUzGq" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
+            <div class="frame"><iframe src="https://www.youtube.com/embed/uNZb6WYvzxc?rel=0" title="Bright and Energetic" loading="lazy" allowfullscreen></iframe></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <div class="head">
+          <div><span class="tag">Gallery</span><h2>Your gallery is now local and filterable.</h2></div>
+          
+        </div>
+        <div class="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="exteriors">Exteriors</button>
+          <button class="filter" data-filter="interiors">Interiors</button>
+          <button class="filter" data-filter="greenery">Greenery</button>
+        </div>
+        <div class="gallery" id="galleryGrid">
+          <article class="card" data-category="exteriors" data-image="assets/gallery/exterior-1.jpg" data-caption="Exterior 1"><div class="media"><img src="assets/gallery/exterior-1.jpg" alt="Exterior 1"></div><div class="body"><span>Exterior</span><span>Open</span></div></article>
+          <article class="card" data-category="exteriors" data-image="assets/gallery/exterior-2.jpg" data-caption="Exterior 2"><div class="media"><img src="assets/gallery/exterior-2.jpg" alt="Exterior 2"></div><div class="body"><span>Exterior</span><span>Open</span></div></article>
+          <article class="card" data-category="interiors" data-image="assets/gallery/interior-1.jpg" data-caption="Interior 1"><div class="media"><img src="assets/gallery/interior-1.jpg" alt="Interior 1"></div><div class="body"><span>Interior</span><span>Open</span></div></article>
+          <article class="card" data-category="interiors" data-image="assets/gallery/interior-2.jpg" data-caption="Interior 2"><div class="media"><img src="assets/gallery/interior-2.jpg" alt="Interior 2"></div><div class="body"><span>Interior</span><span>Open</span></div></article>
+          <article class="card" data-category="greenery" data-image="assets/gallery/greenery-1.jpg" data-caption="Greenery 1"><div class="media"><img src="assets/gallery/greenery-1.jpg" alt="Greenery 1"></div><div class="body"><span>Greenery</span><span>Open</span></div></article>
+          <article class="card" data-category="greenery" data-image="assets/gallery/greenery-2.jpg" data-caption="Greenery 2"><div class="media"><img src="assets/gallery/greenery-2.jpg" alt="Greenery 2"></div><div class="body"><span>Greenery</span><span>Open</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="lifestyle">
+      <div class="wrap">
+        <div class="head">
+          <div><span class="tag">Lifestyle</span><h2>Dining and atmosphere now use your supplied data.</h2></div>
+          <p>The culinary section uses the image derived from the Himachali food article </p>
+        </div>
+        <div class="two">
+          <article class="card">
+            <div class="media" style="aspect-ratio:4/3.1"><img src="assets/lifestyle/culinary-delights.webp" alt="Culinary Delights"></div>
+            <div class="body">
+              <span class="tag">Culinary Delights</span>
+              <h3>Comforting food energy with a Himachali mood.</h3>
+            
+              <a class="btn ghost" href="https://www.deccanchronicle.com/lifestyle/food/relish-heritage-flavours-from-himachal-at-itc-kohenur-1838284" target="_blank" rel="noopener noreferrer">Open Source Article</a>
+            </div>
+          </article>
+          <div class="panel">
+            <h3>A Taste of the Hills</h3>
+            <div class="list">
+              <div><span class="dot"></span><span>Authentic Himachali Flavors: Experience the traditional taste of the hills with our specially curated Pahadi thali, prepared using age-old recipes.</span></div>
+              <div><span class="dot"></span><span>​Locally Sourced Ingredients: We prioritize fresh, seasonal produce sourced directly from Shimla’s local markets and farmers to ensure quality and sustainability.</span></div>
+              <div><span class="dot"></span><span>Dining Amidst Nature: Enjoy your meals in an open-air setting that combines the luxury of glamping with the raw beauty of the Potter's Hill forest.</code>.</span></div>
+            </div>
+            <div class="note" style="margin-top:1rem">    ​"Savor the soul of the mountains on your plate."</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="adventure">
+      <div class="wrap">
+        <div class="head">
+          <div><span class="tag">Adventure Activities</span><h2>Burma Bridge, Commando Net, and Forest Trekking updated.</h2></div>
+          <p>The activity cards now use local files created from the links you provided.</p>
+        </div>
+        <div class="activities">
+          <article class="card"><div class="media" style="aspect-ratio:4/3"><img src="assets/activities/burma-bridge.jpg" alt="Burma Bridge"></div><div class="body"><span class="tag">Burma Bridge</span><h3>Balance, movement, and quick thrill.</h3><p>A strong visual anchor for the property's adventure side.</p></div></article>
+          <article class="card"><div class="media" style="aspect-ratio:4/3"><img src="assets/activities/commando-net.jpg" alt="Commando Net"></div><div class="body"><span class="tag">Commando Net</span><h3>Short-burst challenge for groups and families.</h3><p>Useful for showing a more active, playful experience.</p></div></article>
+          <article class="card"><div class="media" style="aspect-ratio:4/3"><img src="assets/activities/forest-trek.jpg" alt="Forest Trekking"></div><div class="body"><span class="tag">Forest Trekking</span><h3>Nature-led and slower paced.</h3><p>Pairs well with the greenery-heavy feel of the site.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="wrap">
+        <div class="head">
+          <div><span class="tag">Guest Experiences</span><h2>Simple review cards to balance the visuals.</h2></div>
+          <p>The testimonials stay lightweight but help the page feel complete.</p>
+        </div>
+        <div class="reviews">
+          <article class="review"><div class="stars">★★★★★</div><p>"Peaceful location, clean stay options, and a very easy getaway mood."</p><b>Rajesh &amp; Kavya</b></article>
+          <article class="review"><div class="stars">★★★★★</div><p>"The stay types and pricing make it easy to plan for couples or families."</p><b>Ananya Singh</b></article>
+          <article class="review"><div class="stars">★★★★★</div><p>"Loved the greenery and the activity options around the property."</p><b>Meera Patel &amp; Family</b></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="head">
+          <div><span class="tag" style="background:rgba(255,255,255,.14);color:#fff">Contact</span><h2>Send a booking enquiry on WhatsApp.</h2></div>
+          <p style="color:rgba(255,255,255,.78)">The form below turns your enquiry into a prefilled WhatsApp message.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-panel">
+            <h3>Reach Camp Potter's Hill</h3>
+            <div class="contact-list">
+              <div class="contact-item"><b>Address</b><p>Summer Hill, Van Vihar, Shimla, Himachal Pradesh 171005</p></div>
+              <div class="contact-item"><b>Phone</b><p><a href="tel:+917876065579">+91 78760-65579</a><br><a href="tel:+918219176573">+91 82191-76573</a></p></div>
+              <div class="contact-item"><b>Email</b><p><a href="mailto:potterhillc@gmail.com">potterhillc@gmail.com</a></p></div>
+              <div class="contact-item"><b>WhatsApp Business</b><p><a href="https://wa.me/918219176573?text=Hi%20Camp%20Potter%27s%20Hill%2C%20I%27d%20like%20to%20book%20a%20stay" target="_blank" rel="noopener noreferrer">+91 82191-76573</a></p></div>
+              <div class="contact-item"><b>Instagram</b><p><a href="https://www.instagram.com/potters.hill?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">@potters.hill</a></p></div>
+              <div class="contact-item"><b>Facebook</b><p><a href="https://www.facebook.com/share/1CGA1gpV1p/" target="_blank" rel="noopener noreferrer">Potter's Hill on Facebook</a></p></div>
+            </div>
+          </div>
+          <div class="form-card">
+            <h3>Share your dates and stay type.</h3>
+            <form class="form" id="bookingForm">
+              <div class="grid">
+                <div class="field"><label for="guestName">Full Name</label><input id="guestName" name="guestName" type="text" required></div>
+                <div class="field"><label for="guestPhone">Phone Number</label><input id="guestPhone" name="guestPhone" type="tel" required></div>
+              </div>
+              <div class="grid">
+                <div class="field"><label for="stayType">Stay Type</label><select id="stayType" name="stayType" required><option value="">Select</option><option>Mud House</option><option>Luxury Tent</option><option>Cottage</option></select></div>
+                <div class="field"><label for="guests">Guests</label><select id="guests" name="guests" required><option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+              </div>
+              <div class="grid">
+                <div class="field"><label for="checkIn">Check-in</label><input id="checkIn" name="checkIn" type="date" required></div>
+                <div class="field"><label for="checkOut">Check-out</label><input id="checkOut" name="checkOut" type="date" required></div>
+              </div>
+              <div class="field"><label for="specialRequest">Special Requests</label><textarea id="specialRequest" name="specialRequest"></textarea></div>
+              <button class="btn primary" type="submit">Send Enquiry on WhatsApp</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><p>© <span id="year"></span> Camp Potter's Hill. All rights reserved.</p><div class="foot-links"><a href="#stay">Stay</a><a href="#gallery">Gallery</a><a href="#adventure">Adventure</a><a href="#contact">Contact</a></div></div></footer>
+  <a class="float" href="https://wa.me/918219176573?text=Hi%20Camp%20Potter%27s%20Hill%2C%20I%27d%20like%20to%20book%20a%20stay" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">W</a>
+
+  <div class="lightbox" id="lightbox"><img id="lightboxImage" src="" alt=""></div>
+  <div class="modal" id="stayModal"><div class="sheet"><div class="sheet-head"><div><span class="tag" id="modalTag">Stay Details</span><h3 id="modalTitle">Stay</h3></div><button class="close" id="modalClose" aria-label="Close">×</button></div><div class="sheet-body"><p id="modalText"></p><div class="chips" id="modalChips"></div><a class="btn primary" id="modalLink" href="#" target="_blank" rel="noopener noreferrer">Book on WhatsApp</a></div></div></div>
+
+  <script>
+    const byId = (id) => document.getElementById(id);
+    const whatsappNumber = "918219176573";
+    byId("menuBtn").addEventListener("click", () => byId("mobileNav").classList.toggle("open"));
+    document.querySelectorAll(".mobile a").forEach((a) => a.addEventListener("click", () => byId("mobileNav").classList.remove("open")));
+
+    const tabs = document.querySelectorAll(".tab");
+    const videos = document.querySelectorAll("[data-panel]");
+    tabs.forEach((tab) => tab.addEventListener("click", () => {
+      tabs.forEach((t) => t.classList.toggle("active", t === tab));
+      videos.forEach((panel) => panel.classList.toggle("active", panel.dataset.panel === tab.dataset.video));
+    }));
+
+    const filters = document.querySelectorAll(".filter");
+    const gallery = document.querySelectorAll("#galleryGrid .card");
+    filters.forEach((btn) => btn.addEventListener("click", () => {
+      filters.forEach((b) => b.classList.toggle("active", b === btn));
+      gallery.forEach((card) => { card.style.display = btn.dataset.filter === "all" || card.dataset.category === btn.dataset.filter ? "" : "none"; });
+    }));
+
+    gallery.forEach((card) => card.addEventListener("click", () => {
+      byId("lightboxImage").src = card.dataset.image;
+      byId("lightboxImage").alt = card.dataset.caption;
+      byId("lightbox").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }));
+    byId("lightbox").addEventListener("click", () => { byId("lightbox").classList.remove("open"); document.body.style.overflow = ""; });
+
+    const stays = {
+      mudhouses: {tag:"2 Premium Units",title:"Mud Houses",text:"Two rustic stay units priced at Rs. 3000 per night.",chips:["Rs. 3000 per night","Rustic feel","Hill stay"],msg:"Hi Camp Potter's Hill, I'm interested in booking a Mud House."},
+      tents: {tag:"6 Premium Units",title:"Luxury Tents",text:"Six glamping-style units priced between Rs. 1500 and Rs. 2000 per night.",chips:["Rs. 1500 - 2000","Glamping","Scenic"],msg:"Hi Camp Potter's Hill, I'm interested in booking a Luxury Tent."},
+      cottages: {tag:"9 Premium Units",title:"Cottages",text:"Nine cottage units priced between Rs. 1500 and Rs. 2000 per night.",chips:["Rs. 1500 - 2000","Cozy","Family fit"],msg:"Hi Camp Potter's Hill, I'm interested in booking a Cottage."}
+    };
+    document.querySelectorAll("[data-stay]").forEach((btn) => btn.addEventListener("click", () => {
+      const item = stays[btn.dataset.stay];
+      byId("modalTag").textContent = item.tag;
+      byId("modalTitle").textContent = item.title;
+      byId("modalText").textContent = item.text;
+      byId("modalChips").innerHTML = item.chips.map((chip) => `<span class="chip">${chip}</span>`).join("");
+      byId("modalLink").href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(item.msg)}`;
+      byId("stayModal").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }));
+    const closeModal = () => { byId("stayModal").classList.remove("open"); document.body.style.overflow = ""; };
+    byId("modalClose").addEventListener("click", closeModal);
+    byId("stayModal").addEventListener("click", (e) => { if (e.target === byId("stayModal")) closeModal(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") { byId("lightbox").classList.remove("open"); closeModal(); } });
+
+    byId("bookingForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const data = new FormData(e.target);
+      const lines = [
+        "Hi Camp Potter's Hill, I'd like to enquire about a stay.",
+        "",
+        `Name: ${data.get("guestName")}`,
+        `Phone: ${data.get("guestPhone")}`,
+        `Stay Type: ${data.get("stayType")}`,
+        `Guests: ${data.get("guests")}`,
+        `Check-in: ${data.get("checkIn")}`,
+        `Check-out: ${data.get("checkOut")}`,
+        `Special Requests: ${data.get("specialRequest") || "None"}`
+      ];
+      window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(lines.join("\\n"))}`, "_blank", "noopener");
+    });
+    byId("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
